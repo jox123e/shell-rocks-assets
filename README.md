@@ -1,1 +1,1 @@
-# assets-from-addon
+# only assets here 
